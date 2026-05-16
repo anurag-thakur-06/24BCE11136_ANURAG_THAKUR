@@ -1,0 +1,44 @@
+show databases ;
+		create database mongodblearning ;
+        drop database mongodblearning ;
+        create database mongodblearning ;
+        drop database mongodblearning ;
+        create database 13may ;
+        use 13may;
+        create table cse (
+        sid int8,
+        sname varchar(50),
+        smarks int1
+        ) ;
+        create table mechanical(
+        sid int8,
+        sname varchar(50),
+        smarks int1
+        ) ;
+        
+        show tables from 13may;
+        select* from cse ;
+        insert into cse values(1,'Anurag',100);
+        select* from cse ;
+        create table EEE(
+        sid int1,
+        sname varchar(50),
+        smarks int1);
+        insert into cse values(2,'Diska',99);
+        insert into cse values(3,'sumit',82);
+        insert into cse values(4,'harsh',92);
+        insert into cse values(5,'Diksha',99);
+        select* from cse ;
+        insert into eee values(1,'raghav',99);
+        insert into eee values(2,'adrija',38);
+        insert into eee values(3,'arnav',82);
+        insert into eee values(4,'suresh',89);
+         select* from eee ;
+         
+         delete from cse where sid =2;
+          insert into mechanical values(1,'utkarsh',82);
+          insert into mechanical values(2,'jayanth',100);
+          insert into mechanical values(3,'pratyush',92);
+          insert into mechanical values(4,'ridhi',56);
+          insert into mechanical values(5,'abhiram',78);
+          select * from mechanical ;
